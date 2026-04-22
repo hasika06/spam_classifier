@@ -1,0 +1,4 @@
+# No external dependencies required.
+# This project uses only Python standard library modules:
+#   - math, re, os, pickle, csv, string, collections
+# Python 3.7+ is required.
